@@ -1,3 +1,9 @@
+## [7.0.1](https://github.com/halestudio/hale-cli/compare/v7.0.0...v7.0.1) (2026-12-03)
+
+### Bug Fixes
+
+* **deps:** update dependency eu.esdihumboldt.hale:bom to v7.0.1 ([22fb093](https://github.com/halestudio/hale-cli/commit/22fb093c95dea53d37d1f04abd90aa34061d0b7b))
+
 ## [7.0.0](https://github.com/halestudio/hale-cli/compare/v6.3.2...v7.0.0) (2026-11-24)
 
 ### ⚠ BREAKING CHANGES
